@@ -702,5 +702,17 @@
             "text": "\u001b\r"
         },
         "when": "terminalFocus"
+    },
+    {
+        "key": "f5",
+        "command": "-workbench.action.debug.start"
+    },
+    {
+        "key": "f5",
+        "command": "-debug.openView"
+    },
+    {
+        "key": "f5",
+        "command": "-workbench.action.debug.continue"
     }
 ]
