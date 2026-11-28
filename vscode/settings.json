@@ -120,7 +120,6 @@
   },
   "terminal.integrated.enableVisualBell": true,
   "terminal.integrated.fontSize": 16,
-  "terminal.integrated.cwd": "${env:HOME}/code",
 
   // Main editor:
   "window.clickThroughInactive": false,
