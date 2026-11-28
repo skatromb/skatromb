@@ -33,7 +33,7 @@
 - Before publishing PR, organize commits so that each contains sensible part of work
 - Create PRs as drafts and ask for a review
 - After PR merged: cleanup worktree + branch, pull `main`
-- Commits: one-line subject, no body, no `feat:`/`fix:` prefix, ≤50 chars
+- Commits: one-line subject, no `feat:`/`fix:` prefix, ≤50 chars
 - PR/issue bodies: think of draft PR body, then make it SUPER concise. No file-by-file recap, just what's done and why done one-liners
 - After PR is created or modified, run a `ponytail:ponytail-review` subagent on it
 - Dependent PRs: use `gh stack`, never hand-set base branch
