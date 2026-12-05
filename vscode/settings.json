@@ -49,12 +49,11 @@
   "editor.suggestOnTriggerCharacters": false,
   "editor.acceptSuggestionOnCommitCharacter": false,
   "editor.parameterHints.enabled": false,
-  "editor.tabCompletion": "on",
   "editor.suggestSelection": "recentlyUsed",
   "editor.quickSuggestions": {
-    "other": false, // change to "true" to enable regular code suggetions
-    "comments": false,
-    "strings": false
+    "other": "off",  // turn on to get regular coding suggestions
+    "comments": "off",
+    "strings": "off",
   },
   "editor.autoIndent": "keep",
   "editor.inlineSuggest.enabled": false,
@@ -209,5 +208,6 @@
   "git.blame.statusBarItem.enabled": true,
   "window.confirmSaveUntitledWorkspace": false,
   "githubPullRequests.pullBranch": "never",
-  "workbench.preferredDarkColorTheme": "Navigate Dark"
+  "workbench.preferredDarkColorTheme": "Navigate Dark",
+  "editor.quickSuggestionsDelay": 10000
 }

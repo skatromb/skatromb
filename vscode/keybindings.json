@@ -305,10 +305,6 @@
         "when": "suggestWidgetHasFocusedSuggestion && suggestWidgetVisible && textInputFocus"
     },
     {
-        "key": "shift+cmd+t",
-        "command": "editor.action.goToTypeDefinition"
-    },
-    {
         "key": "ctrl+i",
         "command": "editor.action.triggerSuggest",
         "when": "editorHasCompletionItemProvider && textInputFocus && !editorReadonly && !suggestWidgetVisible"
@@ -321,10 +317,6 @@
     {
         "key": "ctrl+f",
         "command": "-cursorRight"
-    },
-    {
-        "key": "shift+cmd+t",
-        "command": "workbench.action.toggleMaximizedPanel"
     },
     {
         "key": "ctrl+shift+g",
@@ -422,8 +414,11 @@
     },
     {
         "key": "shift+cmd+t",
-        "command": "workbench.action.terminal.new",
-        "when": "terminalProcessSupported || terminalWebExtensionContributedProfile"
+        "command": "workbench.action.terminal.new"
+    },
+    {
+        "key": "shift+cmd+t",
+        "command": "-workbench.action.reopenClosedEditor"
     },
     {
         "key": "ctrl+shift+`",
