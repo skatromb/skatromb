@@ -160,6 +160,8 @@
   "python.experiments.enabled": false,
   "python.testing.autoTestDiscoverOnSaveEnabled": false,
 
+  "markdown.preview.fontSize": 16,
+
   "workbench.colorCustomizations": {
     // I customize these two, because other people might
     // want to have error and warning decorations even in `pustota` theme.
