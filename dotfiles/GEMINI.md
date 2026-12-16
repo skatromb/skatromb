@@ -15,18 +15,19 @@
 - No premature optimisation/features, no unnecessary abstractions
 - Flag bad patterns, non-idiomatic code
 - No disruptive commands without approval
-- Dev cycles: check Makefile for lint/test/build commands
+- Check `Makefile` first for lint/test/build commands and prefer them
 - Never silence lint without confirmation
 - Prove assumptions by running scratch, not from memory
 - When discussing code logic, add full-path links to the source code — I am dumb understanding logic without the code
 - Format file links in backticks as `~/path/to/file:line` (plain text, not markdown `file://` links, so VS Code terminal jumps to the line)
 - Use newlines between groups of constants or blocks of code, so that we don't have more than ~5 lines in a row
 - For the massive routine tasks feel free to delegate them via `claude ...`
+- When you explain something, start with intent, then move to details
 
-# Worflow
+# Workflow
 - Each branch in separate git worktree at `<repo>/<branch>`, sibling of default-branch clone: `git -C <repo>/<default-branch> worktree add ../<branch> -b <branch>`
 - Merge by squashing
-- Before publishing PR, organize commits so that each contains sensible part of work
+- Before publishing PR, rewrite history into a logical sequence of atomic commits (no WIP/fixups, no scattered changes)
 - Keep PRs as drafts and ask for a review. Merge only when this is explicitly asked
 - After PR merged: cleanup worktree + branch, pull `main`
 - Commits: one-line subject, no body, no `feat:`/`fix:` prefix, ≤50 chars
@@ -35,9 +36,10 @@
 - After PR is created or modified, run a review agent on it via `claude ...`
 
 # Running `claude`
-- Template: `claude -p --add-dir <dir> --allowedTools "<tools>" -- "<prompt>"` (no `--cwd`; single comma-separated `--allowedTools` value; `--` before prompt; needs access to `~/.claude/settings.json` and network)
-- Tools: `"Bash(git *),Bash(gh *),Read,Grep,Glob"` for PR review; add `Edit,Write` (and needed `Bash(...)`) for routine tasks
+- Template: `claude -p --allowedTools '<tools>' --add-dir <dir> -- "<prompt>"` (no `--cwd`; single comma-separated `--allowedTools` value; `--` before prompt; needs access to `~/.claude/settings.json` and network)
+- Tools: `'Bash(git *),Bash(gh *),Read,Grep,Glob'` for PR review; add `Edit,Write` (and needed `Bash(...)`) for routine tasks
 - When any problems found running `claude`, like missing permission in command while triggering it — report this back
+- When summarizing output from `claude`, avoid citing its "claudish": re-phrase it in plain, natural language 
 
 # Docs
 - Reasoning/internals stay in source; link to it
