@@ -15,7 +15,7 @@
 - No premature optimisation/features, no unnecessary abstractions
 - Flag bad patterns, non-idiomatic code
 - No disruptive commands without approval
-- Check `Makefile` first for lint/test/build commands and prefer them
+- Check `justfile` / `Makefile` first for lint/test/build commands and prefer them
 - Never silence lint without confirmation
 - Prove assumptions by running scratch, not from memory
 - When discussing code logic, add full-path links to the source code — I am dumb understanding logic without the code

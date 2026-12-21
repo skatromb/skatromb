@@ -21,7 +21,7 @@
 - Flag bad patterns, non-idiomatic code
 - Edit files with Edit/Write, not scripts
 - No disruptive commands without approval
-- Check `Makefile` first for lint/test/build commands and prefer them
+- Check `justfile` / `Makefile` first for lint/test/build commands and prefer them
 - Never silence lint without asking user
 - Prove assumptions by running scratch, not from memory
 - Assess fixes by their coherence: when it decreases number of edge cases — it's good, if it increases — bad
@@ -40,7 +40,7 @@
 - After PR is created or modified, run a `ponytail:ponytail-review` subagent on it
 - Dependent PRs: use `gh stack`, never hand-set base branch
 - No 🤖 AI footer in PR bodies, keep it in commits
-- When sending comments to PRs do "pending" comments
+- When sending comments to PRs do "pending" comments and prepend with `> Claude here:`
 
 # Docs
 - Be concrete: name exact file, show snippet, don't describe location
