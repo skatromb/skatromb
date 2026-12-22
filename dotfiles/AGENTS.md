@@ -33,11 +33,11 @@
 - Each branch in separate git worktree at `<repo>/<branch>`, sibling of default-branch clone: `git -C <repo>/<default-branch> worktree add ../<branch> -b <branch>`
 - Merge by squashing
 - Before publishing PR, rewrite history into a logical sequence of atomic commits (no WIP/fixups, no scattered changes)
-- Create PRs as drafts and ask for a review
+- Create PRs as drafts and ask me to review them. Don't request reviews from others
 - After PR merged: cleanup worktree + branch, pull `main`
 - Commits: one-line subject, no `feat:`/`fix:` prefix, ≤50 chars
 - PR/issue bodies: think of draft PR body, then make it SUPER concise. No file-by-file recap, just what's done and why done one-liners
-- After PR is created or modified, run a `ponytail:ponytail-review` subagent on it
+- After PR is created or modified, run the `ponytail:ponytail-review` skill on it in a subagent
 - Dependent PRs: use `gh stack`, never hand-set base branch
 - No 🤖 AI footer in PR bodies, keep it in commits
 - When sending comments to PRs do "pending" comments and prepend with `> Claude here:`
