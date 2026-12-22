@@ -13,24 +13,6 @@
         "when": "listFocus && !inputFocus"
     },
     {
-        "key": "alt+cmd+up",
-        "command": "-editor.action.insertCursorAbove",
-        "when": "editorTextFocus"
-    },
-    {
-        "key": "alt+cmd+down",
-        "command": "-editor.action.insertCursorBelow",
-        "when": "editorTextFocus"
-    },
-    {
-        "key": "shift+cmd+up",
-        "command": "editor.action.insertCursorAbove"
-    },
-    {
-        "key": "shift+cmd+down",
-        "command": "editor.action.insertCursorBelow"
-    },
-    {
         "key": "cmd+e",
         "command": "-actions.findWithSelection"
     },
